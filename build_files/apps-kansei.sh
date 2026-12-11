@@ -106,7 +106,7 @@ dnf5 -y install --skip-unavailable river xdg-desktop-portal-wlr xdg-desktop-port
 #dnf5 copr disable zhangyi6324/noctalia-shell
 #dnf5 copr disable brycensranch/gpu-screen-recorder-git
 
-#dnf5 -y config-manager addrepo --from-repofile=https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
+dnf5 -y config-manager addrepo --from-repofile=https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
 dnf5 -y --enablerepo terra install --skip-unavailable noctalia noctalia-greeter umbriel \
     xdg-desktop-portal-umbriel
 # the following enables a copr, disables it,

@@ -88,27 +88,12 @@ dnf5 -y install --skip-unavailable river xdg-desktop-portal-wlr xdg-desktop-port
   topgrade niri wayvnc cosmic-session brasero node-exporter \
   syncthing keyd rocm-opencl rocm-runtime distrobox \
   boinc-client boinc-manager xdg-utils dillo noctalia \
-  budgie-desktop cava phinger-cursors
-
-
-# quickshell package set testing
-#dnf5 -y copr enable errornointernet/quickshell
-#dnf5 -y copr enable avengemedia/dms
-#dnf5 -y copr enable zhangyi6324/noctalia-shell
-#dnf5 -y copr enable brycensranch/gpu-screen-recorder-git
-
-#dnf5 -y install noctalia-qs
-#dnf5 -y install --skip-unavailable cava qt6-qtmultimedia i2c-tools wl-clipboard cliphist matugen dgop
-#dnf5 -y install dms noctalia-shell
-
-#dnf5 copr disable errornointernet/quickshell
-#dnf5 copr disable avengemedia/dms
-#dnf5 copr disable zhangyi6324/noctalia-shell
-#dnf5 copr disable brycensranch/gpu-screen-recorder-git
+  cava phinger-cursors
 
 dnf5 -y config-manager addrepo --from-repofile=https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
 dnf5 -y --enablerepo terra install --skip-unavailable noctalia noctalia-greeter umbriel \
-    xdg-desktop-portal-umbriel
+    xdg-desktop-portal-umbriel luciole
+
 # the following enables a copr, disables it,
 # and then installs one specific package from it.
 # this prevents this copr overriding other packages
@@ -120,10 +105,6 @@ dnf5 -y copr disable ublue-os/packages
 
 dnf5 -y copr enable kylegospo/webapp-manager
 dnf5 -y install webapp-manager
-
-dnf5 -y copr enable lionheartp/Hyprland
-dnf5 -y --enablerepo copr:copr.fedorainfracloud.org:lionheartp:Hyprland install luciole-git
-dnf5 -y copr disable lionheartp/Hyprland
 
 
 #flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo

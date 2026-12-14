@@ -1,11 +1,5 @@
 # Kansei Personal Workstation Images
 
-This repository is for my personal use on a couple Fedora Atomic workstations.
+This repository is for my personal use on a couple Fedora Atomic workstations, specifically a laptop used to test my own [T2-Atomic](https://github.com/kansei-os/t2-atomic) bootc images for T2 Macs, as well as an old 'gaming rig'. The packages published here aren't intended or recommended for public consumption, but this repo is left public in the spirit of "open systems", a peek behind the curtains to see the distro, tooling, cli tools, and userspace utilities I run. Within you'll see the insanity of how many window managers *and* DEs I install, purely out of a love of open source software. I'm always wanting to try different experiences out, despite using Linux since the 1990s.
 
-It is based on [Universal Blue's image template](https://github.com/ublue-os/image-template), which is the recommended way to make your own personal image based on images published by Universal Blue (Bazzite, Bluefin) or Fedora's vanilla bootc images. 
-
-This own repo builds an image based on one of my own [T2-Atomic](https://github.com/kansei-os/t2-atomic) base images, based on a vanilla Fedora bootc image. Another image is a customized Universal Blue Bazzite image.
-
-## Images Published
-* ghcr.io/lauretano/kansei-fedora-cortado:latest
-* ghcr.io/lauretano/kansei-fedora-kansei:falcon (todo: fix the broken naming)
+This repo and the github actions are from [Universal Blue's image template](https://github.com/ublue-os/image-template), the recommended way to make your own personal image based on images published by Universal Blue (Bazzite, Bluefin), though it also works great with Fedora's vanilla bootc images that I use here.

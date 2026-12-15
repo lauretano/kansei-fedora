@@ -18,4 +18,5 @@ dnf5 -y --enablerepo terra install --skip-unavailable asusctl
 
 systemctl enable tailscaled.service
 
+dnf5 -y copr enable scottames/ghostty
 dnf5 -y install --skip-unavailable ghostty

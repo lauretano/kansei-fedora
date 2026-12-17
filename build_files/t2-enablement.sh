@@ -39,7 +39,7 @@ rpm-ostree cliwrap install-to-root / && \
     kernel-devel-matched \
     kernel-tools kernel-tools-libs
 
-dnf5 -y install t2fanrd t2linux-release t2-touchid #per sharpenedblade this will continue as the metapackage to include all the t2 parts
+dnf5 -y install t2fanrd t2linux-release t2-touchid fedora-release-ostree-desktop
 rm -f /usr/share/pipewire/pipewire.conf.d/raop.conf
 
 # remove packages from fedora image macs don't need
@@ -68,10 +68,8 @@ tar -xf /ctx/common/radio.tar -C /lib/firmware/brcm
 #  tar xz --strip-components=4 -C /lib/firmware/brcm --wildcards '*/brcmfmac4355*'
 
 # applying some T2 customizations
-# systemctl mask suspend.target
+# systemctl mask suspend.target #users who wish to disable suspend can do this themselves
 systemctl enable t2fanrd.service
-
-dnf5 install -y fedora-release-ostree-desktop
 
 ls -ald /usr/lib/modules/*
 

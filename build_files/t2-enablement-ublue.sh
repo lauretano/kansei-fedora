@@ -43,7 +43,8 @@ dnf5 -y --repo=copr:copr.fedorainfracloud.org:sharpenedblade:t2linux install \
     kernel-tools \
     kernel-tools-libs \
     kernel-modules-core \
-    kernel-modules-extra #\
+    kernel-modules-extra \
+    kernel-uki-virt #\
     #kernel-devel kernel-devel-matched
 #rpm-ostree cliwrap install-to-root / && \
 #    rpm-ostree override replace --experimental --freeze \
@@ -55,7 +56,7 @@ dnf5 -y --repo=copr:copr.fedorainfracloud.org:sharpenedblade:t2linux install \
 #    kernel-devel kernel-devel-matched \
 #    kernel-tools kernel-tools-libs
 
-dnf5 -y install t2fanrd t2linux-release #per sharpenedblade this will continue as the metapackage to include all the t2 parts
+dnf5 -y install t2fanrd t2linux-release fedora-release-ostree-desktop
 rm -f /usr/share/pipewire/pipewire.conf.d/raop.conf
 
 # remove packages from fedora image macs don't need
@@ -82,8 +83,6 @@ tar -xf /ctx/common/radio.tar -C /lib/firmware/brcm
 # applying some T2 customizations
 #systemctl mask suspend.target
 systemctl enable t2fanrd.service
-
-dnf5 install -y fedora-release-ostree-desktop
 
 ls -ald /usr/lib/modules/*
 

@@ -32,13 +32,13 @@ FROM ghcr.io/kansei-os/t2-atomic-bluefin-dx:latest
 ## the following RUN directive does all the things required to run "build.sh" as recommended.
 
 #t2-enablement is the base package set including kernel
-RUN --mount=type=bind,from=ctx,source=/,target=/ctx \
-    --mount=type=cache,dst=/var/cache \
-    --mount=type=cache,dst=/var/log \
-    --mount=type=tmpfs,dst=/var \
-    /ctx/t2-enablement.sh && \
-    rm -rf /tmp/* /var/tmp/* && \
-    ostree container commit
+#RUN --mount=type=bind,from=ctx,source=/,target=/ctx \
+#    --mount=type=cache,dst=/var/cache \
+#    --mount=type=cache,dst=/var/log \
+#    --mount=type=tmpfs,dst=/var \
+#    /ctx/t2-enablement.sh && \
+#    rm -rf /tmp/* /var/tmp/* && \
+#    ostree container commit
 
 RUN --mount=type=bind,from=ctx,source=/,target=/ctx \
     --mount=type=cache,dst=/var/cache \

@@ -4,8 +4,8 @@ COPY build_files /
 COPY system_files /system_files
 
 # Base Image
-FROM quay.io/fedora/fedora-silverblue:latest
-#FROM ghcr.io/kansei-os/t2-atomic-silverblue:latest
+#FROM quay.io/fedora/fedora-silverblue:latest
+FROM ghcr.io/kansei-os/t2-atomic-bluefin-dx:latest
 ## Other possible base images include:
 # FROM ghcr.io/ublue-os/bazzite:testing
 # FROM ghcr.io/ublue-os/aurora:stable

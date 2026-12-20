@@ -4,8 +4,8 @@ COPY build_files /
 COPY system_files /system_files
 
 # Base Image
-#FROM quay.io/fedora/fedora-silverblue:latest
-FROM ghcr.io/kansei-os/t2-atomic-bluefin-dx:latest
+FROM quay.io/fedora/fedora-silverblue:latest
+#FROM ghcr.io/kansei-os/t2-atomic-bluefin-dx:latest
 ## Other possible base images include:
 # FROM ghcr.io/ublue-os/bazzite:testing
 # FROM ghcr.io/ublue-os/aurora:stable
@@ -52,5 +52,5 @@ RUN --mount=type=bind,from=ctx,source=/,target=/ctx \
 RUN bootc container lint
 
 # Define required labels for this bootc image to be recognized as such.
-LABEL containers.bootc 1
-LABEL ostree.bootable 1
+LABEL containers.bootc=1
+LABEL ostree.bootable=1

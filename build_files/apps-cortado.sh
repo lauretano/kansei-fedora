@@ -60,7 +60,7 @@ dnf5 -y install --skip-unavailable nautilus thunar thunar-archive-plugin thunar-
   gvfs-nfs gvfs-fuse gvfs-archive android-tools slurp grim \
   waybar dunst alacritty foot swayimg cups-pdf wf-recorder \
   SwayNotificationCenter swww papers-nautilus papers-previewer \
-  papers-thumbnailer ghostty system-config-printer-applet
+  papers-thumbnailer ghostty system-config-printer-applet ImageMagick-heic \
 
 #### cli utils
 dnf5 -y install --skip-unavailable curl ffmpeg ffmpegthumbnailer fzf rsync zsh unrar-free xz wodim git cdrecord cdda2wav \

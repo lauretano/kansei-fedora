@@ -6,7 +6,7 @@ set -ouex pipefail
 
 dnf5 -y config-manager addrepo --from-repofile=https://download.docker.com/linux/fedora/docker-ce.repo
 dnf5 -y install tuned tuned-ppd docker-ce docker-ce-cli containerd.io docker-buildx-plugin \
-    docker-compose-plugin node-exporter wodim brasero tailscale
+    docker-compose-plugin node-exporter wodim brasero tailscale gamescope
 
 dnf5 -y copr enable ublue-os/packages
 dnf5 -y config-manager setopt copr:copr.fedorainfracloud.org:ublue-os:packages.enabled=0
